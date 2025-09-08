@@ -1,0 +1,31 @@
+body {
+
+    margin: 450px;
+    padding: 50px;
+    margin-top: 10px;
+    background: rgb(255, 255, 255);
+     /* background: url(./library.jpeg);
+     color: azure; */
+
+} 
+
+.phone{
+
+    color: red;
+}
+
+.input :focus{
+    border-color: rgb(17, 244, 244);
+    background: white;
+
+}
+
+.form__input--error {
+    border-color: red;
+}
+
+.form__button:active {
+    transform: scale(0.98);
+}
+
+
